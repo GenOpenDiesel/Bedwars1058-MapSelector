@@ -1,6 +1,6 @@
 name: BedWars1058-MapSelector
 version: ${project.version}
-author: itz_leoo
+author: genallthebest
 main: me.leoo.bedwars.mapselector.MapSelector
 description: BedWars1058/BedwarsProxy Map Selector Addon
 softdepend:
